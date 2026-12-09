@@ -1,0 +1,10 @@
+Aithos Reviewed Handoff
+Copyright 2026 Aithos Innovation
+
+The included skill is adapted from anthropics/skills, skills/internal-comms,
+commit c82f95bc9d46711013adb11f692bcd915f559ce0.
+Copyright 2026 Anthropic, PBC. Licensed under Apache License 2.0.
+
+Modified by Aithos Innovation in 2026 to format evidence-bound handoffs from
+reviewed receipts and keep authorization outside the drafting workflow.
+No endorsement is implied.

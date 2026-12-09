@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aithos-reviewed-handoff"
+version = "0.1.0"
+description = "Deterministic handoffs from reviewed receipts with request-bound tickets"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+
+[project.scripts]
+aithos-handoff-render = "aithos_reviewed_handoff.render_handoff:main"
+aithos-handoff-boundary = "aithos_reviewed_handoff.handoff_boundary:main"
+
+[tool.setuptools]
+license-files = ["LICENSE", "NOTICE", "skill/LICENSE.txt"]
+
+[tool.setuptools.packages.find]
+include = ["aithos_reviewed_handoff*"]
